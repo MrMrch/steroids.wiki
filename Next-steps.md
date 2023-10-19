@@ -1,5 +1,6 @@
+* add arrows for moving
 * Homepage "Asteroids on Steroid" pixelated / 80s style game
-* WASD for moving / shoot with spacebar
+* WASD /arrows for moving / shoot with spacebar
 * press space to start
 
 * Pixel perfect for collision
