@@ -35,3 +35,5 @@ For example
 * Sound for bonus life
 * Background music in game
 * Background music homescreen?
+
+* Leaderboard page and database (already started on firebase)
